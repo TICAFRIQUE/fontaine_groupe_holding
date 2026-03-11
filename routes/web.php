@@ -3,14 +3,9 @@
 use App\Http\Controllers\backend\AdminController;
 use App\Http\Controllers\backend\DashboardController;
 use App\Http\Controllers\backend\ModuleController;
-use App\Http\Controllers\backend\NewsLettersController;
 use App\Http\Controllers\backend\ParametreController;
 use App\Http\Controllers\backend\PermissionController;
 use App\Http\Controllers\backend\RoleController;
-use App\Http\Controllers\backend\CommandeServiceController;
-use App\Http\Controllers\frontend\BaseController;
-use App\Http\Controllers\frontend\HebergementController;
-use App\Http\Controllers\frontend\NomDomaineController;
 use Illuminate\Support\Facades\Route;
 
 
@@ -82,21 +77,12 @@ Route::middleware(['admin'])->prefix('admin')->group(function () {
         route::post('update/{id}', 'update')->name('module.update');
         route::delete('delete/{id}', 'delete')->name('module.delete');
     });
-
-
- 
 });
 
 
 
 
+#############################ROUTES FRONTEND #############################
 
-
-
-
-
-
-
-
-
-
+//page accueil
+Route::get('/', fn() => view('welcome'))->name('home');
