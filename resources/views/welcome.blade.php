@@ -35,6 +35,10 @@
 
         html {
             scroll-behavior: smooth;
+
+            /** eviter les decallages avec overflow **/
+            overflow-x: hidden;
+
         }
 
         body {
